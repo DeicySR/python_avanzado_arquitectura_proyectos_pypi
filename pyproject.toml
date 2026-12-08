@@ -23,7 +23,7 @@ platzi-news = "platzi_news.main:main"
 
 [dependency-groups]
 dev = [
-    "lxml>=6.0.2",
+    "lxml>=6.2.1",
     "mypy>=1.18.2",
     "pre-commit>=4.3.0",
     "pytest>=8.4.2",
